@@ -1,0 +1,20 @@
+body{
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+}
+h1{
+    text-align: center;
+    color: #ff5a43;
+}
+.hobby-card{
+    text-align: center;
+    border: 2px solid #ff5a43;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: aliceblue;
+}
+.hobby-card h3{
+    color: #ff5a43;
+}
